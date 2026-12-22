@@ -1,0 +1,200 @@
+.logo {
+    max-width: 100px;
+    height: auto;
+    margin: 1%;
+}
+
+.imagenesn {
+    max-width: 200px;
+    text-align: center;
+}
+
+.img-fluid {
+    max-width: min(400px, 100%); /* Ajusta el tamaño máximo, se puede cambiar y probar */
+    height: auto; /* Mantiene la proporción original de la imagen */
+}
+
+h1 {
+    text-align:center;
+    font-family: fantasy; 
+ }
+
+ h2 {
+    text-align: center;
+ }
+ .formulario {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.formulario h2 {
+    color: #172330;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.formulario button {
+    background-color: #7c7d7c;
+    color: #000000;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #88b491;
+}
+
+details {
+  width: 80%; /* Ancho deseado para los detalles */
+  margin: 0 auto; /* Centrar los detalles horizontalmente */
+  text-align: left; /* Alineación del texto dentro de los detalles */
+  padding: 20px; /* Espaciado interno */
+  border: 1px solid #ccc; /* Borde para resaltar los detalles */
+  background-color: #f9f9f9; /* Color de fondo para resaltar los detalles */
+}
+
+  /* Estilos específicos para pantallas pequeñas */
+@media (max-width: 767px) {
+    .navbar-toggler {
+        margin-right: 0; /* Ajusta el margen del botón del menú en pantallas pequeñas */
+    }
+
+    .navbar-nav {
+        flex-direction: column; /* Coloca los elementos del navbar en columna en pantallas pequeñas */
+    }
+
+    .nav-item {
+        text-align: center; /* Centra los elementos del navbar en pantallas pequeñas */
+        margin: 5px 0;
+    }
+
+}
+  
+
+/** Tarjetas Restaurante **/
+
+.wrap{
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .column-2.carta{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 1rem;
+    row-gap: 1rem;
+  }
+  
+  .plato-carta{
+    display: flex;
+    align-items: center;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+  }
+  
+  .img-plato-carta{
+    display: flex;
+    flex-basis: 25%;
+    justify-content: center;
+  }
+  
+  .img-plato-carta img{
+    max-width: 100px;
+    max-height: 75px;
+  }
+  
+  .title-plato-carta{
+    border: 1px solid #e5e5e5;
+    border-bottom: none;
+    border-top: none;
+    flex-basis: 60%;
+    padding: 0 1rem;
+  }
+  
+  .precio-plato-carta{
+    display: flex;
+    flex-basis: 15%;
+    justify-content: center;
+    font-weight: bold;
+  }
+
+  /* Imagenes de abajho en index */
+
+  .container-imagenes {
+    display: flex;
+}
+
+.container-imagenes img {
+    width: 33.33%; /* Establece que cada imagen ocupe el 33.33% del ancho del contenedor */
+    margin: 0; /* Elimina cualquier margen */
+    padding: 0; /* Elimina cualquier relleno */
+    box-sizing: border-box; /* Incluye el borde y el relleno en el ancho y alto especificados */
+}
+
+@media (max-width:680px){
+    .column-2.carta{
+      grid-template-columns: repeat(1,1fr);
+    }
+  }
+
+
+  /* Estilos para la carta amplia */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: #ccc;
+    text-decoration: none;
+}
+
+/* Pasar raton por encima de la foto carta y que se sombree */
+
+.img-plato-carta img {
+  cursor: pointer;
+}
